@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"sys.h": "c",
+			"stm32f4xx.h": "c",
+			"stm32f4xx_rcc.h": "c",
+			"cstddef": "c",
+			"string": "c",
+			"optional": "c",
+			"limits": "c",
+			"memory": "c",
+			"new": "c",
+			"istream": "cpp",
+			"ostream": "cpp",
+			"system_error": "cpp",
+			"array": "cpp",
+			"tuple": "cpp",
+			"type_traits": "cpp",
+			"utility": "cpp",
+			"core_cm4_simd.h": "c"
+		}
+	}
+}
